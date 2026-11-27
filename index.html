@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashish PC Solutions &amp; Services — Online PC Software &amp; Optimization</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Glows -->
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-mini">
+        <span class="brand-bolt">⚡</span>
+        <span id="navBrandName">Ashish PC Solutions</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#services">Services &amp; Charges</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#booking">Book Online</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="openAdminBtn" title="Update Service Charges &amp; Settings">
+          ⚙️ Manage Charges
+        </button>
+        <a href="#booking" class="btn btn-primary btn-sm">
+          Book Support <span class="cart-pill" id="navCartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section with Big Website Heading -->
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-badge" id="heroBadge">ONLINE PC SOFTWARE &amp; OPTIMIZATION HUB</div>
+
+        <h1 class="hero-title" id="heroTitle">
+          ASHISH PC SOLUTIONS &amp; SERVICES
+        </h1>
+
+        <p class="hero-owner-line">
+          Trusted Remote PC Software Expert — Managed by <strong id="heroOwnerName">Ashish</strong>
+        </p>
+
+        <p class="hero-tagline" id="heroTagline">
+          Fast, Safe &amp; Trusted Online PC Support — Windows Update, Driver Solutions, Windows Reset, PC Boost &amp; Gaming FPS Optimization.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#services" class="btn btn-primary btn-lg">Explore Services &amp; Charges</a>
+          <a href="#booking" class="btn btn-outline btn-lg">Connect &amp; Solve PC Problem</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-card">
+            <span class="stat-value">100% Online</span>
+            <span class="stat-label" id="heroRemoteTools">AnyDesk • UltraViewer • TeamViewer</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">Live Screen</span>
+            <span class="stat-label">Transparent Support on Your Screen</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">Instant Quote</span>
+            <span class="stat-label">Clear ₹ Pricing Before Work Starts</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">All Windows</span>
+            <span class="stat-label">Windows 10 &amp; Windows 11 Support</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services & Charges Section -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">PC SOFTWARE SERVICES</span>
+            <h2>Services &amp; Transparent Charges</h2>
+            <p class="section-sub">
+              Apni PC problem ke hisab se ek ya multiple services select karein aur instant estimate dekhein.
+            </p>
+          </div>
+          <button type="button" class="btn btn-ghost" id="quickAdminBtn">
+            ✏️ Update Prices (Admin)
+          </button>
+        </div>
+
+        <!-- Search & Category Filter Bar -->
+        <div class="toolbar">
+          <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input
+              type="search"
+              id="serviceSearch"
+              placeholder="Search service (e.g. Windows update, driver, reset, FPS boost)..."
+              aria-label="Search PC services"
+            />
+          </div>
+          <div class="filter-pills" id="categoryFilters" role="tablist" aria-label="Service categories">
+            <!-- Populated dynamically by app.js -->
+          </div>
+        </div>
+
+        <!-- Services Grid -->
+        <div class="services-grid" id="servicesGrid">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- How Online Support Works -->
+    <section id="how-it-works" class="section section-alt">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-eyebrow">SAFE REMOTE PROCESS</span>
+          <h2>Online PC Problem Kaise Solve Hoti Hai?</h2>
+          <p class="section-sub">
+            Ghar baithe apne laptop ya desktop ki software problems 3 simple steps me fix karwayein.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-num">01</div>
+            <h3>Service Select &amp; Connect</h3>
+            <p>
+              Upar se apni PC service select karein aur neeche booking form ya WhatsApp par apni problem bhejein.
+            </p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">02</div>
+            <h3>Live Remote Session</h3>
+            <p>
+              AnyDesk, UltraViewer ya TeamViewer se safe connection banayein — aap apne screen par sab kuch live dekh sakte hain.
+            </p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">03</div>
+            <h3>Fix, Test &amp; Optimize</h3>
+            <p>
+              Windows update, drivers, reset ya PC boost complete hone ke baad performance test karein aur smooth PC payein.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking & Selected Estimate Section -->
+    <section id="booking" class="section">
+      <div class="container booking-layout">
+        <!-- Left: Selected Services Summary -->
+        <div class="card booking-summary-card">
+          <div class="card-head">
+            <h3>Selected Services Estimate</h3>
+            <button type="button" class="btn-link" id="clearCartBtn">Clear All</button>
+          </div>
+
+          <div id="cartItems" class="cart-items">
+            <!-- Populated by app.js -->
+          </div>
+
+          <div class="cart-totals">
+            <div class="total-row">
+              <span>Selected Services</span>
+              <strong id="cartCountText">0</strong>
+            </div>
+            <div class="total-row total-price-row">
+              <span>Estimated Total</span>
+              <strong id="cartTotalPrice">₹0</strong>
+            </div>
+          </div>
+
+          <div class="trust-note">
+            <span>✅</span>
+            <p>Final charge issue check karne ke baad confirm hota hai. No hidden fees!</p>
+          </div>
+        </div>
+
+        <!-- Right: Client Booking / Connect Form -->
+        <div class="card booking-form-card">
+          <h3>Connect With <span id="formOwnerName">Ashish</span></h3>
+          <p class="form-sub">
+            Apni details bharein — submit karte hi aapka formatted request WhatsApp par ready ho jayega ya copy karke bhej sakte hain.
+          </p>
+
+          <form id="bookingForm" class="form-grid">
+            <div class="form-group">
+              <label for="clientName">Your Name *</label>
+              <input type="text" id="clientName" required placeholder="e.g. Rahul Sharma" />
+            </div>
+
+            <div class="form-group">
+              <label for="clientPhone">WhatsApp / Phone Number *</label>
+              <input type="tel" id="clientPhone" required placeholder="e.g. +91 98765 43210" />
+            </div>
+
+            <div class="form-group">
+              <label for="clientOs">Windows Version</label>
+              <select id="clientOs">
+                <option value="Windows 11">Windows 11</option>
+                <option value="Windows 10">Windows 10</option>
+                <option value="Windows 8.1 / 7">Windows 8.1 / 7</option>
+                <option value="Not Sure">Not Sure</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="remoteApp">Preferred Remote Support App</label>
+              <select id="remoteApp">
+                <option value="AnyDesk">AnyDesk</option>
+                <option value="UltraViewer">UltraViewer</option>
+                <option value="TeamViewer">TeamViewer</option>
+                <option value="Call / Chat Guidance">Only Call / Chat Guidance</option>
+              </select>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="issueDetails">Describe Your PC Problem *</label>
+              <textarea
+                id="issueDetails"
+                rows="3"
+                required
+                placeholder="e.g. Windows update stuck at 45%, low FPS in games, audio driver missing..."
+              ></textarea>
+            </div>
+
+            <div class="form-actions full-width">
+              <button type="submit" class="btn btn-primary btn-lg">
+                💬 Send Request on WhatsApp
+              </button>
+              <button type="button" class="btn btn-outline" id="copyBookingBtn">
+                📋 Copy Request Details
+              </button>
+            </div>
+          </form>
+
+          <div id="bookingFeedback" class="feedback-banner hidden" role="status"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Strip -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <span class="contact-icon">📱</span>
+          <div>
+            <h4>WhatsApp &amp; Direct Call</h4>
+            <p id="contactPhone">+91 98765 43210</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <span class="contact-icon">📧</span>
+          <div>
+            <h4>Email Support</h4>
+            <p id="contactEmail">ashishpcservices@example.com</p>
+          </div>
+        </div>
+        <div class="contact-card">
+          <span class="contact-icon">🕒</span>
+          <div>
+            <h4>Working Hours</h4>
+            <p id="contactHours">Mon – Sun | 9:00 AM – 11:00 PM IST</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>
+        © <span id="footerYear"></span> <strong id="footerBrand">ASHISH PC SOLUTIONS &amp; SERVICES</strong> • Owned by <span id="footerOwner">Ashish</span>
+      </p>
+      <button type="button" class="btn-link" id="footerAdminBtn">Admin: Manage Service Charges</button>
+    </div>
+  </footer>
+
+  <!-- Admin PIN Modal -->
+  <div class="modal-backdrop hidden" id="pinModal" role="dialog" aria-modal="true" aria-labelledby="pinModalTitle">
+    <div class="modal modal-sm">
+      <div class="modal-header">
+        <h3 id="pinModalTitle">🔐 Admin Access</h3>
+        <button type="button" class="modal-close" data-close-modal="pinModal" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted-text">
+          Apne service charges aur website settings update karne ke liye Admin PIN enter karein.
+        </p>
+        <form id="pinForm" class="stack-form">
+          <label for="adminPinInput">Admin PIN</label>
+          <input type="password" id="adminPinInput" placeholder="Enter PIN" required autocomplete="off" />
+          <p class="hint-text">Default PIN: <code>1234</code> (Admin panel me jakar aap ise change kar sakte hain)</p>
+          <p id="pinError" class="error-text hidden">Incorrect PIN. Please try again.</p>
+          <button type="submit" class="btn btn-primary full-btn">Unlock Admin Panel</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Dashboard Modal -->
+  <div class="modal-backdrop hidden" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+    <div class="modal modal-xl">
+      <div class="modal-header">
+        <div>
+          <h3 id="adminModalTitle">⚙️ Admin Panel — Manage Charges &amp; Services</h3>
+          <p class="muted-text">Changes save immediately in your browser. Use "Download Config" to publish updates to your hosting.</p>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="adminModal" aria-label="Close">✕</button>
+      </div>
+
+      <div class="admin-tabs" role="tablist">
+        <button type="button" class="admin-tab active" data-admin-tab="servicesTab">💰 Service Charges &amp; List</button>
+        <button type="button" class="admin-tab" data-admin-tab="settingsTab">🌐 Website &amp; Contact Settings</button>
+        <button type="button" class="admin-tab" data-admin-tab="inquiriesTab">📥 Saved Inquiries (<span id="inquiryBadgeCount">0</span>)</button>
+        <button type="button" class="admin-tab" data-admin-tab="publishTab">🚀 Publish / Backup</button>
+      </div>
+
+      <div class="modal-body admin-body">
+        <!-- Tab 1: Services & Charges -->
+        <div id="servicesTab" class="admin-pane active">
+          <div class="admin-toolbar">
+            <h4>Edit Existing Services &amp; Charges</h4>
+            <button type="button" class="btn btn-primary btn-sm" id="toggleNewServiceBtn">+ Add New Service</button>
+          </div>
+
+          <!-- Add New Service Form -->
+          <form id="newServiceForm" class="add-service-box hidden">
+            <h5>Add a New PC Service</h5>
+            <div class="admin-form-grid">
+              <div class="form-group">
+                <label for="newSvcName">Service Name *</label>
+                <input type="text" id="newSvcName" required placeholder="e.g. SSD Migration &amp; Backup" />
+              </div>
+              <div class="form-group">
+                <label for="newSvcCat">Category *</label>
+                <input type="text" id="newSvcCat" required placeholder="e.g. Windows &amp; OS" list="categorySuggestions" />
+                <datalist id="categorySuggestions">
+                  <option value="Windows &amp; OS"></option>
+                  <option value="Drivers &amp; Hardware"></option>
+                  <option value="Performance &amp; Boost"></option>
+                  <option value="Troubleshooting"></option>
+                </datalist>
+              </div>
+              <div class="form-group">
+                <label for="newSvcPrice">Charge (₹) *</label>
+                <input type="number" id="newSvcPrice" required min="0" placeholder="299" />
+              </div>
+              <div class="form-group">
+                <label for="newSvcOldPrice">Old Price (₹, optional)</label>
+                <input type="number" id="newSvcOldPrice" min="0" placeholder="499" />
+              </div>
+              <div class="form-group">
+                <label for="newSvcDuration">Duration</label>
+                <input type="text" id="newSvcDuration" placeholder="20–30 Mins" />
+              </div>
+              <div class="form-group">
+                <label for="newSvcIcon">Icon (Emoji)</label>
+                <input type="text" id="newSvcIcon" value="💻" maxlength="4" />
+              </div>
+              <div class="form-group full-width">
+                <label for="newSvcDesc">Service Description *</label>
+                <textarea id="newSvcDesc" rows="2" required placeholder="Short details of what is included..."></textarea>
+              </div>
+            </div>
+            <div class="add-service-actions">
+              <button type="submit" class="btn btn-primary btn-sm">Save New Service</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="cancelNewServiceBtn">Cancel</button>
+            </div>
+          </form>
+
+          <div id="adminServicesList" class="admin-services-list">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <!-- Tab 2: Brand & Contact Settings -->
+        <div id="settingsTab" class="admin-pane">
+          <form id="brandSettingsForm" class="admin-form-grid">
+            <div class="form-group full-width">
+              <label for="setBrandTitle">Website Big Heading Name</label>
+              <input type="text" id="setBrandTitle" required />
+            </div>
+            <div class="form-group">
+              <label for="setShortName">Navbar Brand Name</label>
+              <input type="text" id="setShortName" required />
+            </div>
+            <div class="form-group">
+              <label for="setOwnerName">Owner Name</label>
+              <input type="text" id="setOwnerName" required />
+            </div>
+            <div class="form-group full-width">
+              <label for="setBadge">Top Hero Badge Text</label>
+              <input type="text" id="setBadge" required />
+            </div>
+            <div class="form-group full-width">
+              <label for="setTagline">Hero Tagline</label>
+              <textarea id="setTagline" rows="2" required></textarea>
+            </div>
+            <div class="form-group">
+              <label for="setWhatsapp">WhatsApp Number (Country code + digits, no +)</label>
+              <input type="text" id="setWhatsapp" required placeholder="919876543210" />
+            </div>
+            <div class="form-group">
+              <label for="setPhoneDisplay">Display Phone Number</label>
+              <input type="text" id="setPhoneDisplay" required placeholder="+91 98765 43210" />
+            </div>
+            <div class="form-group">
+              <label for="setEmail">Contact Email</label>
+              <input type="email" id="setEmail" required />
+            </div>
+            <div class="form-group">
+              <label for="setWorkingHours">Working Hours</label>
+              <input type="text" id="setWorkingHours" required />
+            </div>
+            <div class="form-group">
+              <label for="setCurrency">Currency Symbol</label>
+              <input type="text" id="setCurrency" required maxlength="3" />
+            </div>
+            <div class="form-group">
+              <label for="setAdminPin">Change Admin PIN</label>
+              <input type="text" id="setAdminPin" required minlength="4" />
+            </div>
+            <div class="form-group full-width">
+              <button type="submit" class="btn btn-primary">Save Website Settings</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Tab 3: Saved Inquiries -->
+        <div id="inquiriesTab" class="admin-pane">
+          <div class="admin-toolbar">
+            <h4>Recent Booking Requests (Saved in Browser)</h4>
+            <button type="button" class="btn btn-ghost btn-sm" id="clearInquiriesBtn">Clear Log</button>
+          </div>
+          <div id="inquiriesList" class="inquiries-list">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+
+        <!-- Tab 4: Publish & Backup -->
+        <div id="publishTab" class="admin-pane">
+          <div class="publish-box">
+            <h4>How to Publish Updated Charges for All Online Customers</h4>
+            <p>
+              Jab aap Admin Panel me prices update karte hain, wo turant aapke browser me save aur live ho jati hain.
+              Agar aapne ye website online host ki hai (Netlify, GitHub Pages, Vercel, ya hosting panel par), to sabhi visitors ko naye rates dikhane ke liye neeche button se updated <code>services-data.js</code> download karke purani file replace kar dein.
+            </p>
+            <div class="publish-actions">
+              <button type="button" class="btn btn-primary" id="downloadConfigBtn">
+                ⬇️ Download Updated services-data.js
+              </button>
+              <button type="button" class="btn btn-outline" id="resetDefaultBtn">
+                ↩️ Reset All Prices to Default
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="adminToast" class="admin-toast hidden" role="status"></div>
+    </div>
+  </div>
+
+  <script src="services-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
