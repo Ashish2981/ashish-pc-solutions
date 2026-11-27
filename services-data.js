@@ -9,7 +9,7 @@ window.DEFAULT_SITE_CONFIG = {
     "badge": "ONLINE PC SOFTWARE & OPTIMIZATION HUB",
     "tagline": "Fast, Safe & Trusted Online PC Support — Windows Update, Driver Solutions, Windows Reset, PC Boost & Gaming FPS Optimization.",
     "whatsappNumber": "7225034867",
-    "phoneDisplay": "+91 9904450619",
+    "phoneDisplay": "+91",
     "email": "spayehuman@gmail.com",
     "workingHours": "Mon – Sun | 9:00 AM – 11:00 PM IST",
     "remoteTools": "AnyDesk • UltraViewer • TeamViewer",
